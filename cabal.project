@@ -1,2 +1,9 @@
-packages: */*.cabal
+packages:
+  appendful
+  genvalidity-appendful
+  appendful-persistent
+
+program-options
+  ghc-options: -Wall -Wincomplete-uni-patterns -Wincomplete-record-updates -Wpartial-fields -Widentities -Wredundant-constraints -Wcpp-undef
+
 test-show-details: direct
