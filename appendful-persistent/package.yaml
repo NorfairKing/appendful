@@ -1,5 +1,5 @@
 name: appendful-persistent
-version: 0.1.0.1
+version: 0.2.0.0
 github: "NorfairKing/appendful"
 author: "Tom Sydney Kerckhove"
 maintainer: "syd@cs-syd.eu"
@@ -20,7 +20,7 @@ library:
   - -fwarn-redundant-constraints
   dependencies:
   - containers
-  - appendful
+  - appendful >=0.2
   - microlens
   - persistent
 
